@@ -1,0 +1,22 @@
+<svg width="800" height="520" viewBox="0 0 800 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="520" rx="36" fill="#071524"/>
+  <circle cx="140" cy="154" r="92" fill="#16334D"/>
+  <circle cx="140" cy="154" r="48" fill="#64E4FF" fill-opacity="0.24" stroke="#64E4FF" stroke-width="4"/>
+  <circle cx="660" cy="154" r="92" fill="#1A2A3C"/>
+  <circle cx="660" cy="154" r="52" fill="#FF5E84" fill-opacity="0.24" stroke="#FF5E84" stroke-width="4"/>
+  <path d="M232 154H568" stroke="url(#paint0_linear)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M344 130L400 154L344 178" stroke="#3DFFAE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M500 130L556 154L500 178" stroke="#3DFFAE" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="88" y="290" fill="white" font-size="34" font-family="Arial, sans-serif" font-weight="700">CAR-T Cell</text>
+  <text x="510" y="290" fill="white" font-size="34" font-family="Arial, sans-serif" font-weight="700">Target Cell</text>
+  <text x="74" y="352" fill="#C9D7E0" font-size="22" font-family="Arial, sans-serif">Immune engineering</text>
+  <text x="480" y="352" fill="#C9D7E0" font-size="22" font-family="Arial, sans-serif">Leukemia response</text>
+  <rect x="58" y="394" width="684" height="66" rx="18" fill="#0E2236" stroke="#16334D"/>
+  <text x="90" y="436" fill="#64E4FF" font-size="20" font-family="Arial, sans-serif">Poster concept: therapy targeting, translational relevance, and Indian research perspective</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="232" y1="154" x2="568" y2="154" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#64E4FF"/>
+      <stop offset="1" stop-color="#3DFFAE"/>
+    </linearGradient>
+  </defs>
+</svg>

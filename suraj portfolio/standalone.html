@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suraj Rishab Kumar | Biotechnology Portfolio</title>
+    <meta
+      name="description"
+      content="Futuristic biotechnology portfolio for Suraj Rishab Kumar featuring research, projects, conferences, skills dashboards, and an interactive biotech admin panel."
+    />
+    <meta
+      name="keywords"
+      content="Suraj Rishab Kumar, biotechnology student, biotech portfolio, molecular biology, microbiology, CAR-T cell therapy, fermentation, SRM Institute"
+    />
+    <meta name="author" content="Suraj Rishab Kumar" />
+    <meta name="theme-color" content="#06111f" />
+    <meta property="og:title" content="Suraj Rishab Kumar | Biotechnology Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore Suraj's research dashboard, biotech projects, poster presentations, and interactive portfolio."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./public/assets/og-card.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./public/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./public/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              biosignal: "#3DFFAE",
+              cyanova: "#64E4FF",
+              slatewave: "#06111f",
+              aurora: "#0b1f35"
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "IBM Plex Sans", "system-ui", "sans-serif"],
+              body: ["IBM Plex Sans", "system-ui", "sans-serif"]
+            }
+          }
+        }
+      };
+
+      window.PORTFOLIO_CONFIG = {
+        emailjsServiceId: "",
+        emailjsTemplateId: "",
+        emailjsPublicKey: ""
+      };
+    </script>
+    <link rel="stylesheet" href="./standalone.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Suraj Rishab Kumar",
+        "jobTitle": "Biotechnology Student",
+        "email": "mailto:suraj280706@gmail.com",
+        "telephone": "+91 9894042239",
+        "alumniOf": "SRM Institute of Science and Technology",
+        "knowsAbout": [
+          "Molecular Biology",
+          "Microbiology",
+          "MALDI-TOF",
+          "Fermentation",
+          "Bioprocessing",
+          "Scientific Presentation"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <div class="loader-shell">
+        <div class="loader-card">
+          <div class="loader-orb"></div>
+          <h1>Loading Suraj&apos;s biotech portfolio...</h1>
+          <p>
+            If this stays on screen, keep internet enabled because the direct-open version loads React and chart modules
+            from a CDN.
+          </p>
+          <p class="loader-note">Hidden admin access: <code>standalone.html#/admin</code></p>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./standalone-app.js"></script>
+    <script>
+      window.setTimeout(function () {
+        if (!window.__portfolioAppMounted) {
+          var root = document.getElementById("root");
+          if (root) {
+            root.innerHTML =
+              '<div class="loader-shell"><div class="loader-card"><h1>The portfolio did not finish loading.</h1><p>This direct-open build needs internet access for React, Framer Motion, Recharts, and EmailJS CDN modules.</p><p>Try reopening with internet enabled, then use <code>standalone.html</code> for the site or <code>standalone.html#/admin</code> for the admin panel.</p></div></div>';
+          }
+        }
+      }, 7000);
+    </script>
+  </body>
+</html>

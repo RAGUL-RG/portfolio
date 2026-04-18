@@ -1,0 +1,16 @@
+{
+  "name": "Suraj Rishab Kumar Portfolio",
+  "short_name": "Suraj Bio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06111f",
+  "theme_color": "#06111f",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
